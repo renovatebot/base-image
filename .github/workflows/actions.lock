@@ -3,8 +3,6 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
-    '.github/workflows/auto-pr.yml':
-        - 'hkusu/review-assign-action@v1.4.0'
     '.github/workflows/build.yml':
         - 'containerbase/internal-tools@v5.5.4'
         - 'docker/setup-qemu-action@v4.4.0'
@@ -97,11 +95,6 @@ dependencies:
         commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
         owner_id: 9919
         repo_id: 259445878
-    'hkusu/review-assign-action@v1.4.0':
-        ref: 'v1.4.0'
-        commit: 'sha1-5bee595fdb9765d4a0bd35724b6302fa15569158'
-        owner_id: 6157540
-        repo_id: 306380934
     'jdx/mise-action@v5.4.0':
         ref: 'v5.4.0'
         commit: 'sha1-3277a0f272901982804abc53abd93520db809be4'
