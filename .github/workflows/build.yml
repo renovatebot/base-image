@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - uses: containerbase/internal-tools/setup@a6ed429d9fbf1112bb45a901e63d0d303a671db6 # v5.5.4
+      - uses: containerbase/internal-tools/setup@v5.5.4
         with:
           save-cache: true
 
@@ -38,7 +38,7 @@ jobs:
       MISE_EXEC_AUTO_INSTALL: 'false'
 
     steps:
-      - uses: containerbase/internal-tools/setup@a6ed429d9fbf1112bb45a901e63d0d303a671db6 # v5.5.4
+      - uses: containerbase/internal-tools/setup@v5.5.4
 
       - name: lint
         run: |
@@ -46,7 +46,7 @@ jobs:
           pnpm check:containerbase
 
       - name: Install the workflow linters
-        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
+        uses: jdx/mise-action@v5.4.0
         with:
           install_args: jactionlint shellcheck zizmor
 
@@ -83,14 +83,14 @@ jobs:
     steps:
       - run: df -h
 
-      - uses: containerbase/internal-tools/setup@a6ed429d9fbf1112bb45a901e63d0d303a671db6 # v5.5.4
+      - uses: containerbase/internal-tools/setup@v5.5.4
         with:
           apt-proxy: true
 
       - uses: $/.github/actions/docker
 
       # allow build cross arch images
-      - uses: docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1 # v4.4.0
+      - uses: docker/setup-qemu-action@v4.4.0
 
       - name: compute channel
         if: inputs.cache
