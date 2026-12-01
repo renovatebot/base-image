@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - uses: containerbase/internal-tools/setup@257b3e12ab9059a54a02565d69beceb4fe3f5243 # v5.5.1
+      - uses: containerbase/internal-tools/setup@a6ed429d9fbf1112bb45a901e63d0d303a671db6 # v5.5.4
         with:
           save-cache: true
 
@@ -38,7 +38,7 @@ jobs:
       MISE_EXEC_AUTO_INSTALL: 'false'
 
     steps:
-      - uses: containerbase/internal-tools/setup@257b3e12ab9059a54a02565d69beceb4fe3f5243 # v5.5.1
+      - uses: containerbase/internal-tools/setup@a6ed429d9fbf1112bb45a901e63d0d303a671db6 # v5.5.4
 
       - name: lint
         run: |
@@ -83,7 +83,7 @@ jobs:
     steps:
       - run: df -h
 
-      - uses: containerbase/internal-tools/setup@257b3e12ab9059a54a02565d69beceb4fe3f5243 # v5.5.1
+      - uses: containerbase/internal-tools/setup@a6ed429d9fbf1112bb45a901e63d0d303a671db6 # v5.5.4
         with:
           apt-proxy: true
 
