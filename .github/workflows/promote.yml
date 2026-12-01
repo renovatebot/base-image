@@ -51,7 +51,7 @@ jobs:
       - run: df -h
 
       # full checkout for semantic-release, which pushes with its own token
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
           show-progress: false
@@ -61,11 +61,11 @@ jobs:
       - uses: $/.github/actions/docker
 
       # allow build cross arch images
-      - uses: docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1 # v4.4.0
+      - uses: docker/setup-qemu-action@v4.4.0
 
-      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
+      - uses: sigstore/cosign-installer@v4.1.4
 
-      - uses: containerbase/internal-tools/setup@a6ed429d9fbf1112bb45a901e63d0d303a671db6 # v5.5.4
+      - uses: containerbase/internal-tools/setup@v5.5.4
         with:
           checkout: false
           apt-proxy: true
@@ -94,7 +94,7 @@ jobs:
       - name: Attest the slim image
         if: steps.release.outputs.slim-digest
         continue-on-error: true
-        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        uses: actions/attest@v4.2.2
         with:
           subject-name: ghcr.io/${{ env.OWNER }}/${{ env.FILE }}
           subject-digest: ${{ steps.release.outputs.slim-digest }}
@@ -103,7 +103,7 @@ jobs:
       - name: Attest the full image
         if: steps.release.outputs.full-digest
         continue-on-error: true
-        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4.2.2
+        uses: actions/attest@v4.2.2
         with:
           subject-name: ghcr.io/${{ env.OWNER }}/${{ env.FILE }}
           subject-digest: ${{ steps.release.outputs.full-digest }}
