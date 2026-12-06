@@ -97,7 +97,7 @@ RUN install-tool dotnet 11.0.100
 
 
 # renovate: datasource=github-releases packageName=helm/helm
-RUN install-tool helm v4.3.2
+RUN install-tool helm v4.3.3
 
 
 # renovate: datasource=github-releases packageName=containerbase/jb-prebuild versioning=semver-extended
