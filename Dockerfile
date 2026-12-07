@@ -140,7 +140,7 @@ RUN install-tool flutter 3.50.2
 RUN install-tool vendir v0.47.0
 
 # renovate: datasource=github-releases packageName=jdx/mise
-RUN install-tool mise v2026.12.4
+RUN install-tool mise v2026.12.5
 
 # --------------------------------------
 # final image
