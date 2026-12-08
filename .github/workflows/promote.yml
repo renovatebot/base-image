@@ -65,7 +65,7 @@ jobs:
 
       - uses: sigstore/cosign-installer@v4.1.4
 
-      - uses: containerbase/internal-tools/setup@v5.5.4
+      - uses: containerbase/internal-tools/setup@v5.5.7
         with:
           checkout: false
           apt-proxy: true
