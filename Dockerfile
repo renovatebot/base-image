@@ -47,7 +47,7 @@ RUN install-tool composer 2.11.3
 
 
 # renovate: datasource=golang-version
-RUN install-tool golang 1.27.4
+RUN install-tool golang 1.27.5
 
 
 # renovate: datasource=github-releases packageName=containerbase/python-prebuild
