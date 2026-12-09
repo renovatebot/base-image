@@ -124,7 +124,7 @@ RUN install-tool bazelisk v1.31.0
 RUN install-tool node 26.14.0
 
 # renovate: datasource=npm
-RUN install-tool pnpm 12.25.1
+RUN install-tool pnpm 12.26.0
 
 # renovate: datasource=npm packageName=@yarnpkg/cli-dist
 RUN install-tool yarn 4.19.0
