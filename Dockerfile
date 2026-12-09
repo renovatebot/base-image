@@ -51,7 +51,7 @@ RUN install-tool golang 1.27.5
 
 
 # renovate: datasource=github-releases packageName=containerbase/python-prebuild
-RUN install-tool python 3.15.2
+RUN install-tool python 3.15.3
 
 # renovate: datasource=pypi
 RUN install-tool conan 2.35.0
