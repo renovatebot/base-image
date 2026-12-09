@@ -86,7 +86,7 @@ RUN install-tool rust 1.100.1
 RUN install-tool ruby 4.0.10
 
 # renovate: datasource=rubygems
-RUN install-tool bundler 4.1.1
+RUN install-tool bundler 4.1.2
 
 # renovate: datasource=rubygems
 RUN install-tool cocoapods 1.17.0
