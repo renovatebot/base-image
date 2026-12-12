@@ -186,8 +186,8 @@ importers:
   .:
     devDependencies:
       '@containerbase/semantic-release-pnpm':
-        specifier: 1.4.4
-        version: 1.4.4(semantic-release@25.0.9(supports-color@7.2.0))
+        specifier: 1.4.5
+        version: 1.4.5(semantic-release@25.0.9(supports-color@7.2.0))
       '@types/node':
         specifier: 24.19.4
         version: 24.19.4
@@ -257,8 +257,8 @@ packages:
       zod:
         optional: true
 
-  '@containerbase/semantic-release-pnpm@1.4.4':
-    resolution: {integrity: sha512-Jpph9T1Kjy7GdfeqAYETkmGr5MKg82rg2FMoQ5JQ7y65Rv8RQmmaVIQtOPoxwwEykugV9Axzvj0V9hU2f0hwfw==}
+  '@containerbase/semantic-release-pnpm@1.4.5':
+    resolution: {integrity: sha512-ZEg3+RLqdo/WTvvLPsQwBunwzpWxLlRp+d+lYHMkPL8SkjgZs2vBZcvhEzxOrR8rofj59lnc1CS6+QdYellU5g==}
     engines: {node: ^22.11.0 || ^24}
     peerDependencies:
       semantic-release: ^24.0.0 || ^25.0.0
@@ -1676,7 +1676,7 @@ snapshots:
     optionalDependencies:
       zod: 4.6.7
 
-  '@containerbase/semantic-release-pnpm@1.4.4(semantic-release@25.0.9(supports-color@7.2.0))':
+  '@containerbase/semantic-release-pnpm@1.4.5(semantic-release@25.0.9(supports-color@7.2.0))':
     dependencies:
       '@semantic-release/error': 4.0.0
       aggregate-error: 5.1.0
