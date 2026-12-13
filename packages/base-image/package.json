@@ -37,7 +37,7 @@
     "provenance": true
   },
   "dependencies": {
-    "@containerbase/base": "15.1.28"
+    "@containerbase/base": "15.1.29"
   },
   "peerDependencies": {
     "zod": "^4.0.0"
