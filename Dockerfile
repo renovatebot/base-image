@@ -33,7 +33,7 @@ RUN install-tool gradle 9.9.4
 
 
 # renovate: datasource=github-releases packageName=containerbase/erlang-prebuild versioning=semver-extended
-RUN install-tool erlang 29.1.3.0
+RUN install-tool erlang 29.2.0.0
 
 # renovate: datasource=github-releases packageName=elixir-lang/elixir
 RUN install-tool elixir v1.20.5
