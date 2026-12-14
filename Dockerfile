@@ -109,7 +109,7 @@ RUN install-tool bun 1.4.5
 
 
 # renovate: datasource=github-releases packageName=containerbase/nix-prebuild
-RUN install-tool nix 2.36.0
+RUN install-tool nix 2.36.1
 
 
 # renovate: datasource=github-releases packageName=jetify-com/devbox
