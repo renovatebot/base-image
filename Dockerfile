@@ -113,7 +113,7 @@ RUN install-tool nix 2.36.1
 
 
 # renovate: datasource=github-releases packageName=jetify-com/devbox
-RUN install-tool devbox 0.23.0
+RUN install-tool devbox 0.23.1
 
 
 # renovate: datasource=github-releases packageName=bazelbuild/bazelisk
