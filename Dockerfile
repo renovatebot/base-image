@@ -75,7 +75,7 @@ RUN install-tool pipenv 2026.13.1
 RUN install-tool poetry 2.5.3
 
 # renovate: datasource=pypi
-RUN install-tool uv 0.13.15
+RUN install-tool uv 0.13.16
 
 
 # renovate: datasource=docker
