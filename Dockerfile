@@ -121,7 +121,7 @@ RUN install-tool bazelisk v1.31.0
 
 
 # renovate: datasource=github-releases packageName=containerbase/node-prebuild versioning=node
-RUN install-tool node 26.15.0
+RUN install-tool node 26.15.1
 
 # renovate: datasource=npm
 RUN install-tool pnpm 12.29.0
