@@ -1,6 +1,6 @@
 ARG BASE_IMAGE_TYPE=slim
 
-FROM ghcr.io/containerbase/base:15.1.50@sha256:c5ec2ef45a7059300aef296cdece64cff3bfa997d2e3ffd679a4c3df9c941b00 AS base
+FROM ghcr.io/containerbase/base:15.1.52@sha256:9d6121fde71213a3f4c275b37dfb98ac2b35a970faebecfef9ed19d1be28e6cd AS base
 
 ARG APT_HTTP_PROXY
 
