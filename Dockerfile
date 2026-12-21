@@ -54,7 +54,7 @@ RUN install-tool golang 1.27.5
 RUN install-tool python 3.15.3
 
 # renovate: datasource=pypi
-RUN install-tool conan 2.35.0
+RUN install-tool conan 2.36.0
 
 # renovate: datasource=pypi
 RUN install-tool copier 9.19.1
