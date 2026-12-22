@@ -57,7 +57,7 @@ RUN install-tool python 3.15.3
 RUN install-tool conan 2.36.0
 
 # renovate: datasource=pypi
-RUN install-tool copier 9.19.1
+RUN install-tool copier 9.19.2
 
 # renovate: datasource=pypi
 RUN install-tool hashin 1.0.5
