@@ -134,7 +134,7 @@ RUN install-tool yarn 4.19.0
 RUN install-tool dart 3.14.4
 
 # renovate: datasource=github-releases packageName=containerbase/flutter-prebuild
-RUN install-tool flutter 3.50.3
+RUN install-tool flutter 3.50.4
 
 # renovate: datasource=github-releases packageName=carvel-dev/vendir
 RUN install-tool vendir v0.47.0
