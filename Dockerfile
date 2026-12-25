@@ -105,7 +105,7 @@ RUN install-tool jb 0.6.0.2
 
 
 # renovate: datasource=npm
-RUN install-tool bun 1.4.5
+RUN install-tool bun 1.5.0
 
 
 # renovate: datasource=github-releases packageName=containerbase/nix-prebuild
