@@ -72,7 +72,7 @@ RUN install-tool pip-tools 7.7.0
 RUN install-tool pipenv 2026.19.0
 
 # renovate: datasource=pypi
-RUN install-tool poetry 2.5.3
+RUN install-tool poetry 2.5.4
 
 # renovate: datasource=pypi
 RUN install-tool uv 0.14.0
