@@ -79,7 +79,7 @@ RUN install-tool uv 0.14.0
 
 
 # renovate: datasource=docker
-RUN install-tool rust 1.100.1
+RUN install-tool rust 1.101.0
 
 
 # renovate: datasource=github-releases packageName=containerbase/ruby-prebuild
