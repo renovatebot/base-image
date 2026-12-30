@@ -69,7 +69,7 @@ RUN install-tool pdm 2.30.1
 RUN install-tool pip-tools 7.7.0
 
 # renovate: datasource=pypi
-RUN install-tool pipenv 2026.20.0
+RUN install-tool pipenv 2026.20.1
 
 # renovate: datasource=pypi
 RUN install-tool poetry 2.5.4
